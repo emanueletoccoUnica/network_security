@@ -12,7 +12,6 @@ PORT = 9101
 STATUS_OPCODE = bytes([0x00])
 
 def tshark(filters):
-    #'bluetooth.src == d0:3e:7d:7a:c8:3d'
     cmd = [
         "tshark", "-2" ,
         "-r", CAPTURE_FILE,
